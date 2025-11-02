@@ -1,103 +1,93 @@
-import Image from "next/image";
+"use client";
 
 export default function Home() {
   return (
-    <div className="font-sans grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20">
-      <main className="flex flex-col gap-[32px] row-start-2 items-center sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={180}
-          height={38}
-          priority
-        />
-        <ol className="font-mono list-inside list-decimal text-sm/6 text-center sm:text-left">
-          <li className="mb-2 tracking-[-.01em]">
-            Get started by editing{" "}
-            <code className="bg-black/[.05] dark:bg-white/[.06] font-mono font-semibold px-1 py-0.5 rounded">
-              app/page.tsx
-            </code>
-            .
-          </li>
-          <li className="tracking-[-.01em]">
-            Save and see your changes instantly.
-          </li>
-        </ol>
+    <div className="min-h-screen bg-gradient-to-br from-emerald-50 via-teal-50 to-cyan-50 flex items-center justify-center p-4">
+      <div className="w-full max-w-md">
+        <div className="bg-gradient-to-br from-emerald-600 to-teal-700 rounded-3xl shadow-2xl p-8 text-white relative overflow-hidden">
+          <div className="absolute top-0 right-0 w-40 h-40 bg-white/10 rounded-full -mr-20 -mt-20"></div>
+          <div className="absolute bottom-0 left-0 w-32 h-32 bg-white/10 rounded-full -ml-16 -mb-16"></div>
+          
+          <div className="relative z-10">
+            <div className="text-center mb-6">
+              <div className="text-5xl mb-4">📚</div>
+              <h1 className="text-2xl font-bold mb-2">My Education Journey</h1>
+              <div className="w-16 h-1 bg-white/50 mx-auto rounded-full"></div>
+            </div>
 
-        <div className="flex gap-4 items-center flex-col sm:flex-row">
-          <a
-            className="rounded-full border border-solid border-transparent transition-colors flex items-center justify-center bg-foreground text-background gap-2 hover:bg-[#383838] dark:hover:bg-[#ccc] font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 sm:w-auto"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={20}
-              height={20}
-            />
-            Deploy now
-          </a>
-          <a
-            className="rounded-full border border-solid border-black/[.08] dark:border-white/[.145] transition-colors flex items-center justify-center hover:bg-[#f2f2f2] dark:hover:bg-[#1a1a1a] hover:border-transparent font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 w-full sm:w-auto md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Read our docs
-          </a>
+            <div className="space-y-4 mb-6">
+              <div className="bg-white/20 backdrop-blur-sm rounded-2xl p-4 transform hover:scale-105 transition-transform">
+                <div className="flex items-center gap-3">
+                  <div className="text-3xl">✅</div>
+                  <div>
+                    <div className="font-semibold text-lg">Primary School</div>
+                    <div className="text-sm text-white/80">Std 1-8 ✓ Completed</div>
+                  </div>
+                </div>
+              </div>
+
+              <div className="bg-white/20 backdrop-blur-sm rounded-2xl p-4 transform hover:scale-105 transition-transform">
+                <div className="flex items-center gap-3">
+                  <div className="text-3xl">✅</div>
+                  <div>
+                    <div className="font-semibold text-lg">Secondary School</div>
+                    <div className="text-sm text-white/80">Form 1-4 ✓ Completed</div>
+                  </div>
+                </div>
+              </div>
+
+              <div className="bg-white/20 backdrop-blur-sm rounded-2xl p-4 transform hover:scale-105 transition-transform">
+                <div className="flex items-center gap-3">
+                  <div className="text-3xl">✅</div>
+                  <div>
+                    <div className="font-semibold text-lg">University</div>
+                    <div className="text-sm text-white/80">Year 1-4 ✓ Completed</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div className="bg-amber-500/30 backdrop-blur-sm border-2 border-amber-300/50 rounded-2xl p-5 mb-6">
+              <div className="text-center">
+                <div className="text-4xl mb-2">😅</div>
+                <div className="font-bold text-xl mb-2">PLOT TWIST!</div>
+                <div className="text-base leading-relaxed">
+                  Turns out I didn&apos;t finish it all... 
+                  <br />
+                  <span className="text-sm italic">
+                    But I&apos;m reading these instead:
+                  </span>
+                </div>
+              </div>
+            </div>
+
+            <div className="space-y-3">
+              <div className="bg-white/30 backdrop-blur-sm rounded-xl p-3 flex items-center gap-3">
+                <div className="text-2xl">📖</div>
+                <div className="text-sm font-medium">
+                  &quot;How to Make Money in Stocks in Kenya&quot;
+                </div>
+              </div>
+              <div className="bg-white/30 backdrop-blur-sm rounded-xl p-3 flex items-center gap-3">
+                <div className="text-2xl">💼</div>
+                <div className="text-sm font-medium">
+                  &quot;Building a Profitable Business&quot;
+                </div>
+              </div>
+            </div>
+
+            <div className="mt-6 text-center">
+              <div className="text-xs text-white/70 italic">
+                Who needs a degree when you have hustle? 💪🇰🇪
+              </div>
+            </div>
+          </div>
         </div>
-      </main>
-      <footer className="row-start-3 flex gap-[24px] flex-wrap items-center justify-center">
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/file.svg"
-            alt="File icon"
-            width={16}
-            height={16}
-          />
-          Learn
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/window.svg"
-            alt="Window icon"
-            width={16}
-            height={16}
-          />
-          Examples
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/globe.svg"
-            alt="Globe icon"
-            width={16}
-            height={16}
-          />
-          Go to nextjs.org →
-        </a>
-      </footer>
+
+        <div className="mt-6 text-center text-sm text-gray-600">
+          <p>Screenshot this for your WhatsApp status! 📱</p>
+        </div>
+      </div>
     </div>
   );
 }
